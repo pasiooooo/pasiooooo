@@ -1,3 +1,5 @@
+![](https://komarev.com/ghpvc/?username=pasiooooo&abbreviated=true)
+
 ### Zotero
 
 [Quick Switcher](https://github.com/pasiooooo/zotero-quickSwitcher) — Find papers and switch tabs with the keyboard.\
