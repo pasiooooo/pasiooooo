@@ -11,5 +11,3 @@
 ### Browser
 
 [Paper Trail](https://github.com/pasiooooo/chrome-paperTrail) — Keep a searchable history of papers opened across sites.
-
-![](https://komarev.com/ghpvc/?username=pasiooooo&abbreviated=true)
