@@ -1,5 +1,3 @@
-![](https://komarev.com/ghpvc/?username=pasiooooo&abbreviated=true)
-
 ### Zotero
 
 [Quick Switcher](https://github.com/pasiooooo/zotero-quickSwitcher) — Find papers and switch tabs with the keyboard.\
@@ -13,3 +11,5 @@
 ### Browser
 
 [Paper Trail](https://github.com/pasiooooo/chrome-paperTrail) — Keep a searchable history of papers opened across sites.
+
+![](https://komarev.com/ghpvc/?username=pasiooooo&abbreviated=true)
